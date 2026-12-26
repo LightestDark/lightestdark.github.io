@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta property="og:title" content="Abdul-Wase Khawar, engineering portfolio"><meta property="og:description" content="Electronics, firmware and mechanical projects."><meta property="og:image" content="https://wase.is-a.dev/media/t-nixie.jpg"><meta property="og:url" content="https://wase.is-a.dev/"><meta property="og:type" content="website">
+<title>Abdul-Wase Khawar, engineering portfolio</title>
+<meta name="claude:search" content="Engineering portfolio for Abdul-Wase Khawar with annotated project pages on electronics, robotics and mechanical builds. Clean white layout led by large annotated photos, with videos, a 3D model, a skill filter and a print version.">
+<meta name="description" content="Engineering portfolio of Abdul-Wase Khawar, General Engineering MEng student at King’s College London: electronics, robotics and mechanical design.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231c2637'/%3E%3Ctext x='16' y='22' font-size='15' font-family='sans-serif' text-anchor='middle' fill='white'%3EAK%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f3f0;--ink:#1c2637;--mute:#4d5666;--line:#c9ccc6;--accent:#a5341f;--soft:#e8eae5;--sheet:#fdfdfb;--edge:2px solid #1c2637;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Schibsted Grotesk',system-ui,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}main:focus{outline:none}
+header{background:var(--sheet);border-bottom:1px solid var(--line)}header .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 32px;padding-block:18px}
+header a{color:var(--mute);text-decoration:none;padding:6px 0;font-size:1.15rem;font-weight:500}header a:hover{color:var(--ink)}header .home{color:var(--ink);font-weight:700;font-size:1.55rem;letter-spacing:-.02em}
+nav{display:flex;flex-wrap:wrap;gap:4px 34px}nav a[aria-current]{color:var(--ink);font-weight:600;box-shadow:inset 0 -3px var(--accent)}
+h1{font-size:clamp(1.9rem,5vw,2.9rem);line-height:1.12;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance}
+h2{font-size:1.4rem;line-height:1.25;margin:64px 0 16px;letter-spacing:-.01em}
+p,li,dd{max-width:65ch}img,video,model-viewer{display:block;max-width:100%}
+.intro{padding:40px 0 0}.intro .contact{display:flex;flex-wrap:wrap;gap:6px 24px;font-weight:600}.intro h1{font-size:clamp(1.9rem,4.6vw,3rem);max-width:28ch;margin-bottom:20px}.intro p{margin:0 0 14px;font-size:1.1rem}.intro .say{font-size:clamp(1.35rem,3vw,1.8rem);line-height:1.35;max-width:32ch}
+.finder{display:flex;margin-top:24px;border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:26px;overflow-x:auto;min-width:0;max-width:100%}
+.tabs button{font:500 1.02rem 'Schibsted Grotesk',sans-serif;color:var(--mute);background:none;border:0;border-bottom:3px solid transparent;padding:10px 0 11px;cursor:pointer;white-space:nowrap}
+.tabs button:hover{color:var(--ink)}.tabs button[aria-pressed=true]{color:var(--ink);font-weight:600;border-bottom-color:var(--accent)}.tabs span{font:500 .75rem 'Schibsted Grotesk',system-ui,sans-serif;color:var(--mute);margin-left:6px}.tabs button:focus-visible{outline-offset:-3px}
+#results h2{margin-top:56px}ul.features,ul.gallery,ul.notes{list-style:none;padding:0;margin:0}
+.features{display:grid;gap:32px}.feature{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:32px;align-items:center;max-width:none}
+.features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 32px}
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 22px}
+.card a{display:block;text-decoration:none;color:var(--ink)}.card img{display:block;width:100%;height:auto;aspect-ratio:3/2;border:1px solid var(--ink)}.card a>img{margin:0}.card .name{border-top:0}
+.name{display:block;font-weight:700;line-height:1.3}.features .name{font-size:1.55rem}.card a:hover .name{text-decoration:underline;text-decoration-thickness:2px}
+.card p{margin:4px 0 0}.features .out{font-size:1.1rem}.features .out+p{color:var(--mute);font-size:.98rem}.gallery p{font-size:.92rem;color:var(--mute);line-height:1.5}
+.notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}.notes h3{font-size:1.1rem;margin:0}.notes h3 a{color:var(--ink)}.notes p{margin:6px 0 0;font-size:.95rem;color:var(--mute)}
+.small{font-size:.88rem;color:var(--mute)}.cards{display:grid;gap:20px;list-style:none;padding:0}
+article{padding-top:40px}.crumb{margin:0 0 6px;color:var(--mute);font-size:.95rem}.lead{font-size:1.15rem;margin:0 0 28px}
+figure{margin:0 auto 36px;width:fit-content;max-width:100%}figure figcaption{contain:inline-size;margin:0;padding-top:10px;max-width:none}
+video,model-viewer{border:var(--edge)}
+figure:has(.pins){border:var(--edge);background:var(--sheet);padding:8px}.pins img{border:1px solid var(--ink)}
+figure:has(.pins){min-width:min(300px,100%)}
+.pins+figcaption{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:12px;margin-top:8px;padding:8px 6px 2px;border-top:var(--edge)}.pins+figcaption strong{border-right:1px solid var(--ink);padding-right:12px}.pins+figcaption ol{grid-column:1/-1}
+.card{border:var(--edge);background:var(--sheet);padding:8px;display:flex;flex-direction:column}.card .name{margin:0;padding:10px 6px 8px;border-bottom:1px solid var(--ink)}.card p{margin:0;padding:8px 6px 0}.card .out+p{margin-top:8px;border-top:1px solid var(--line)}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;align-items:start}.duo .pins img{max-height:440px}
+.pins{position:relative;width:fit-content;max-width:100%;margin:0 auto}
+.pins{position:relative;width:fit-content;max-width:100%;margin:0 auto}
+.pins b{position:absolute;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:#fff;border:2px solid #fff;font:600 .9rem 'Schibsted Grotesk',system-ui,sans-serif}
+.pins img{display:block;max-height:74vh;width:auto;height:auto}
+.hero .pins img{max-height:80vh}
+figcaption{font-size:.93rem;color:var(--mute);margin:10px auto 0;max-width:65ch;text-align:left}
+figcaption ol{margin:4px 0 0;padding-left:20px;color:var(--ink)}
+.summary{display:flex;flex-wrap:wrap;gap:1px;margin:0;padding:0;border:var(--edge);background:var(--ink)}
+dt{font:500 .8rem 'Schibsted Grotesk',system-ui,sans-serif;color:var(--mute);margin-bottom:4px}dd{margin:0}.summary div{flex:1 1 220px;background:var(--sheet);padding:12px 16px}.summary div:first-child{flex-basis:100%;font-size:1.25rem;font-weight:600}
+video{display:block;width:auto;height:440px;max-width:100%}
+model-viewer{width:100%;height:440px;background:#4a505a}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.95rem}th,td{text-align:left;vertical-align:top;padding:10px 16px 10px 0;border-bottom:1px solid var(--line)}thead th{font:500 .8rem 'Schibsted Grotesk',system-ui,sans-serif;color:var(--mute)}tbody th{font-weight:500}.st{font-weight:600;white-space:nowrap}
+.mono{font-family:'Schibsted Grotesk',system-ui,sans-serif;font-weight:500}
+details{margin-top:56px;border-block:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:600}
+.next{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:48px}
+footer{margin-top:72px;padding-block:24px 40px;border-top:1px solid var(--line);color:var(--mute);font-size:.95rem}
+.skip{position:absolute;left:-999px}.skip:focus{left:20px;top:8px;background:var(--bg);padding:8px;z-index:2}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:760px){.duo,.notes,.features{grid-template-columns:minmax(0,1fr)}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.tabs{gap:20px}.summary{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){header .home{font-size:1.35rem;width:100%}header a{font-size:1.02rem}nav{gap:2px 16px}header nav a{font-size:.98rem}.pins b{width:24px;height:24px;font-size:.75rem}video{height:360px}.gallery{gap:14px}
+ thead{position:absolute;left:-999px}tbody tr,tbody th,tbody td{display:block;border:0;padding:2px 0;white-space:normal}tbody tr{border-bottom:1px solid var(--line);padding:10px 0}}
+.wrap{max-width:1320px}
+.intro{padding-top:26px}.intro h1{font-size:clamp(1.7rem,2.9vw,2.3rem);max-width:none;margin-bottom:8px}.intro p{font-size:1.02rem;max-width:none;margin:0}
+.finder{margin-top:10px}#results h2{margin-top:28px}.features{gap:32px 28px}.features .name{font-size:1.4rem}
+h2{margin-top:48px}
+.top{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start;padding-top:0}article{padding-top:28px}
+.top .side{flex:1 1 300px;min-width:0}.top h1{font-size:clamp(1.7rem,2.6vw,2.35rem)}.top .lead{margin-bottom:18px}.top .summary div{flex-basis:100%}.solo .side{max-width:760px}
+.top>figure{order:-1;margin:0;width:auto;flex:0 1 min(calc(78vh * var(--r,1.6) + 20px),calc(100% - 330px));min-width:0}
+.top>figure .pins,.shots .pins{width:100%}.top>figure .pins img,.shots .pins img{width:100%;height:auto;max-height:none}
+.shots{display:flex;flex-wrap:wrap;gap:20px;align-items:flex-start}
+.shots figure:has(.pins){margin:0;width:auto;min-width:0;flex:var(--r) 1 calc(var(--r) * 320px);max-width:calc(var(--r) * 620px)}
+.text{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:0 48px}
+.film{width:fit-content}.film video{height:auto;width:auto;max-height:78vh;min-height:0}.top>.film{flex:0 1 auto}.top>.film video{height:78vh;width:auto}
+@media(max-width:860px){.top{flex-direction:column;align-items:stretch;gap:0}.top .side{display:contents}.top .side>*{order:1}.top>figure,.top>.film{order:2;flex:none;width:100%}.top .side>.summary{order:3;margin-top:20px}.top>.film video{width:auto;max-width:100%;height:auto;max-height:70vh;margin:0 auto}.solo .side{max-width:none}}
+/* no boxes: pictures and white space do the separating */
+.card{border:0;background:none;padding:0}.card img{border:0}.card .name{border:0;padding:12px 0 0}.card .line{display:block;margin-top:2px;color:var(--mute);line-height:1.45}
+.features{gap:48px 28px}.features .line{font-size:1.05rem}.gallery{gap:36px 20px}.gallery .line{font-size:.92rem}
+figure:has(.pins){border:0;background:none;padding:0}.pins img{border:0}video,model-viewer{border:0}
+.pins+figcaption{display:block;border:0;margin:0;padding:8px 0 0}.pins+figcaption strong{border:0;padding:0;margin-right:4px}
+.summary{display:block;border:0;background:none;border-top:2px solid var(--ink)}.summary div,.top .summary div{background:none;padding:12px 0;border-bottom:1px solid var(--line)}
+.sheet .summary{display:grid;grid-template-columns:1fr 1fr;column-gap:20px}.sheet .summary div{padding:6px 0}.sheet .summary div:first-child{grid-column:1/-1}
+.notes{display:block;border-top:2px solid var(--ink)}.notes li{max-width:none;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) minmax(0,1.4fr);gap:4px 28px;padding:16px 0;border-bottom:1px solid var(--line)}.notes p{margin:0;font-size:1rem;color:var(--ink)}.notes p+p{color:var(--mute)}.notes h3{font-size:1.15rem}
+@media(max-width:760px){.notes li{grid-template-columns:minmax(0,1fr)}}
+/* one project per printed A4 page */
+.printing>header,.printing footer{display:none}
+.sheet{break-after:page}.sheet:last-child{break-after:auto}
+.sheet h1{font-size:1.7rem}.sheet h2{font-size:1.05rem;margin:14px 0 4px}.sheet .hero{margin:8px auto 12px}.sheet .hero .pins{width:fit-content}.sheet .hero .pins img{width:auto;max-height:400px}.sheet .obj{font-size:.85rem;margin:8px 0;max-width:none}.sheet .pins b{width:20px;height:20px;font-size:.7rem}
+.sheet .summary{font-size:.85rem}.sheet .summary div{padding:6px 10px}.sheet .summary div:first-child{font-size:1rem}.sheet ul{margin:4px 0;font-size:.85rem}.sheet .cards .name{font-size:1rem}.sheet ul.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:24px}.sheet ul.cards .name{font-size:1rem}
+.minis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:10px}.minis figure{margin:0 auto;padding:4px;min-width:220px}.minis .pins img{max-height:215px}.minis figcaption{font-size:.75rem}
+.sheet figcaption{font-size:.75rem}.sheet .minis figcaption ol{display:flex;flex-wrap:wrap;gap:0 18px}
+.tabs{flex-wrap:wrap;overflow:visible;gap:0 20px}
+ul.sk{display:flex;flex-wrap:wrap;gap:0 30px;margin:2px 0;padding-left:18px}ul.sk li{max-width:none}
+.text+.text ul,.film video{max-width:100%}.shots~.film video,h2+.film video{max-height:480px}
+.sheet ul.sk{margin:0;gap:0 24px}.sheet .summary div{padding:4px 0}
+/* print portfolio page layout */
+.printing{background:#fff}.printing .wrap{max-width:none;padding:0}
+.sheet h1{margin:0 0 4px;font-size:1.65rem}.sheet .crumb{margin:0 0 4px;font-size:.8rem}.sheet .out{margin:0;font-size:.95rem;max-width:none}
+.sheet .hero{margin:10px auto}.sheet .hero .pins img{max-height:200px;max-width:100%}
+.sheet figcaption{font-size:.72rem;line-height:1.4;margin-top:0}.sheet .pins+figcaption ol{display:flex;flex-wrap:wrap;gap:0 24px}
+.sheet .cols{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;font-size:.78rem;line-height:1.45;border-top:2px solid var(--ink)}
+.sheet .cols h2{font-size:.9rem;margin:8px 0 2px}.sheet .cols p{margin:0}.sheet .cols ul{margin:0;padding-left:16px;font-size:inherit}
+.sheet .minis{margin-top:12px;align-items:start}.sheet .minis .pins img{max-height:125px;max-width:100%}
+.sheet .tools{font-size:.75rem;max-width:none;margin:10px 0 0;padding-top:6px;border-top:1px solid var(--line)}
+.sheet .minis figcaption ol{display:flex;flex-wrap:wrap;gap:0 18px}
+.sheet:nth-of-type(4) .hero .pins img{max-height:170px}.sheet:nth-of-type(4) .minis .pins img{max-height:110px}
+.cover ul.cards{gap:28px 20px}.cover .card .line{font-size:.9rem}
+.pg{height:272mm;overflow:hidden;break-after:page;display:flex;flex-direction:column}.pg:last-child{break-after:auto}
+.pg h1{font-size:1.6rem;margin:0 0 4px}.pg h2{font-size:.9rem;margin:0 0 4px}.pg p,.pg li{font-size:.76rem;line-height:1.4;max-width:none;margin:0}.pg .o{font-size:.92rem;font-weight:600;margin-bottom:8px}
+.pg figure{margin:0;width:auto;text-align:center}.pg .pins{width:fit-content;margin:0 auto}.pg .pins b{width:20px;height:20px;font-size:.7rem}.pg figcaption{font-size:.66rem;text-align:center;margin-top:3px}
+.pg .hero .pins img{height:112mm;width:auto;max-width:186mm;max-height:none;object-fit:contain}
+.pg .row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}.pg .row .pins img{height:52mm;width:100%;max-height:none;object-fit:contain}
+.pg .three{display:grid;grid-template-columns:1fr 1.15fr 1.15fr;gap:14px;border-top:2px solid var(--ink);margin-top:auto;padding-top:8px}.pg ul{margin:0;padding-left:14px}
+.pg .tiles{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}.pg .tiles img{width:100%;aspect-ratio:3/2;object-fit:cover}.pg .tiles h2{margin:6px 0 0}
+@page{size:A4;margin:11mm}
+.pins img{cursor:zoom-in}dialog{border:0;padding:0;max-width:96vw;max-height:92vh;overflow:auto}dialog::backdrop{background:#000c}dialog img{display:block;width:max(92vw,900px);max-width:none;height:auto}dialog button{position:sticky;left:8px;top:8px;margin:8px;padding:10px 18px;font:600 1rem system-ui}
+details .shots{margin-top:16px}
+figcaption,.pins+figcaption,.small,.gallery .line{font-size:1rem}dt{font-size:.9rem}.tabs span{font-size:.85rem}
+figcaption,.small,.tabs span,dt,.card .line,.crumb{color:#3a4252}
+@media print{figcaption,.sheet figcaption{font-size:.72rem}}
+.cover ul.cards{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:10px}.cover .cards .line{font-size:.75rem}.cover h2{margin:18px 0 8px}
+@media print{.sheet:nth-of-type(2) .hero .pins img{max-height:290px}.sheet:nth-of-type(3) .hero .pins img{max-height:340px}.sheet:nth-of-type(4) .hero .pins img{max-height:340px}.sheet:nth-of-type(5) .hero .pins img{max-height:340px}.sheet:nth-of-type(6) .hero .pins img{max-height:200px}.sheet:nth-of-type(7) .hero .pins img{max-height:340px}}
+</style></head><body>
+<a class="skip" href="#app" onclick="event.preventDefault();document.getElementById('app').focus()">Skip to content</a>
+<header><div class="wrap"><a class="home" href="#home">Abdul-Wase Khawar</a><nav aria-label="Main"><a href="#home">Projects</a><a href="#about">About</a><a href="https://github.com/LightestDark">GitHub</a><a href="mailto:wase.khawar@hotmail.com">Email</a><a href="Abdul-Wase-Khawar-CV.pdf">CV</a></nav></div></header>
+<div class="wrap">
+<main id="app" tabindex="-1"></main>
+<footer>Abdul-Wase Khawar, London. <a href="mailto:wase.khawar@hotmail.com">wase.khawar@hotmail.com</a> · <a href="https://github.com/LightestDark">LightestDark on GitHub</a></footer>
+</div>
+<noscript><p>This portfolio needs JavaScript. You can still read my <a href="Abdul-Wase-Khawar-CV.pdf">CV</a>.</p></noscript>
+<script>
+const E="Electronics & embedded",R="Robotics & controls",M="Mechanical & CAD";
+/* One entry per project. figs: [file in media/, caption]. pins: [x%, y%, label] on the first figure. */
+const P=[
+{id:"nixie",name:"Nixie Clock",title:"An eight-tube Nixie clock powered from USB-C",cat:[E],
+sum:"A two-board clock built around eight IN-14 tubes.",
+facts:[["8","IN-14 tubes"],["4.98 V → 170 V","measured input and anode rails"],["2","custom PCBs"],["≈1.5 A at 5 V","power draw"]],
+tools:["KiCad","LTspice","CircuitPython","Raspberry Pi Pico 2 W","High-voltage design","Oscilloscope debugging"],
+goal:["Drive eight IN-14 tubes safely from a USB-C supply.","Keep time when no network update is available.","Fit the electronics into a finished enclosure."],
+did:["Designed both PCBs myself.","Designed the tube board and control board in KiCad, with high-voltage clearance and creepage distances.","Designed and simulated a multiplexed high-voltage driver in LTspice, and selected 200 V Zener protection to suppress ghosting.","Engineered NPN/PNP switching stages and calculated current-limiting resistors.","Programmed the clock in CircuitPython and debugged signal timing with an oscilloscope."],
+problem:["The last startup bug","The decimal points misbehaved at boot. The fix was to blank the dot drivers and set the expander output latches before enabling the outputs."],
+result:["All eight tubes operate and the battery-backed DS3231 keeps time.","The enclosure is finished."],
+pins:[[55,43,"IN-14 tubes"],[52,76,"Finished enclosure"]],
+figs:[["nixie","The finished clock running."],["nixie-model","Blender render of the clock."],["nixie-render","KiCad render of the tube board."],["nixie-layout","PCB layout views, including the Pico 2 W, clock module and buzzer positions."]],
+video:["nixie","Bench test showing the tubes above the stacked boards."],
+model:["nixie.glb","3D model of the Nixie clock"]},
+{id:"boat",name:"RC Boat",title:"A Wi-Fi boat that collects floating balls",cat:[R,E],
+sum:"Two hulls, two propellers and a central basket.",
+facts:[["2","independently driven propellers"],["Wi-Fi UDP","control link"],["≈0.5 m/s","speed"],["≈2 kg","mass"],["≈30 min","continuous runtime on two 18650 cells"]],
+tools:["Arduino Nano 33 IoT","C++","Circuit building","Motor control","CAD"],
+goal:["Steer towards floating objects.","Capture them and carry them in a central basket."],
+did:["Wrote Arduino C++ firmware that receives steering and throttle over Wi-Fi UDP.","Mixed those commands into left and right motor outputs, so a thrust difference turns the boat.","Thinned the chassis from the prototype to cut weight and excess buoyancy.","Chose a PLA catcher over a net, which could have caught in the propellers.","Wired the control electronics on the bench and on a hand-soldered board.","Packed the shaft tubes with grease to keep water out."],
+problem:["Fine control around the joystick centre","I added a deadzone at the centre, then mapped speed exponentially beyond it."],
+result:["In the pool demonstration the boat turned and collected several balls in its basket.","Top speed about 0.5 m/s, with about 30 minutes of continuous running."],
+pins:[[27,45,"Twin hulls"],[53,51,"Collection basket"]],
+learned:"A hull can be too buoyant: thinning the chassis improved on my prototype and saved weight.",
+figs:[["boat","The assembled boat with its basket fitted."],["boat-cad","CAD of the first prototype."],["boat-props","Underside: one propeller on each hull."],["boat-drive","CAD of the motor, shaft and propeller assembly."],["boat-bench","Joystick and Arduino wired on the bench."],["boat-remote","Joystick in its printed housing."]],
+video:["boat","Pool test: approach, turn and collect."]},
+{id:"bmos",name:"BMOS",title:"A BMO handheld with offline voice and camera AI",cat:[M,E],
+sum:"A Raspberry Pi handheld and offline AI companion in a 3D-printed case.",
+facts:[["7 °C","lower sustained temperature"],["Fusion 360","case design"],["RetroPie","customised Linux build"]],
+tools:["Fusion 360","Blender","3D printing","Microcontroller","Raspberry Pi","Linux","Thermal design","Whisper","OpenWakeWord","Gemma","Piper","Moondream","KiCad"],
+goal:["Fit a screen, controls and Raspberry Pi into a BMO-shaped case (the character from Adventure Time).","Run a customised RetroPie build.","Add an offline AI companion with voice and vision."],
+did:["Designed two printed enclosures in Blender and Fusion 360.","Configured a customised RetroPie Linux build.","Rerouted the vents to lower the operating temperature.","Built an offline voice assistant on the open-source <a href=\"https://github.com/brenpoly/be-more-agent\">Be More Agent</a>: Whisper, a 3B Gemma model and Piper.","Trained a custom wake word and BMO voice.","Made a custom interface with a Steam connector, camera and physical buttons.","Added camera vision with Moondream.","Designed a seven-button controller PCB in KiCad."],
+problem:["Getting the voice pipeline to work","The hardest part was linking every stage from wake word to spoken reply with a very small model on a Raspberry Pi 5, while keeping it reasonably fast. Using a quantised model cut the reply time from about a minute to about 30 s."],
+result:["I recorded a 7 °C drop in sustained operating temperature after rerouting the vents."],
+pins:[[45,30,"Screen"],[33,61,"Front controls"]],
+learned:"On a small computer, the links between stages matter as much as the model.",
+figs:[["bmos","The handheld with screen opening and controls."],["bmos-green","Green case."],["bmos-blue","Blue case."]]},
+{id:"beacon",name:"Beacon Deployment Arm",title:"A rover arm that places radio beacons (in development)",cat:[M,R],
+sum:"A four-joint arm and gripper for the UKSEDS Olympus Rover Trials 2026–27.",
+facts:[["6","beacons to place"],["30 × 30 × 40 mm","beacon size, 20 g maximum"],["5","STS3215 bus servos"]],
+tools:["CAD","Mechanism design","Bus servos","Wrist camera"],
+goal:["Take beacons from a rear cassette and place them on uneven ground.","Fold into a latched position for a drop test of about 1 m."],
+did:["I’m designing the front-mounted arm and gripper.","The design has four joints, a gripper and a wrist camera.","Chose a self-centring pivot claw, avoiding sliding rails that sand could affect."],
+result:["In development. The images are CAD and nothing has been physically validated yet."],
+pins:[[82,45,"Gripper"],[62,27,"Arm links"],[36,52,"Rover body"]],
+figs:[["arm-rover","CAD of the rover with the arm."],["arm-joint","CAD close-up of a joint."]]},
+{id:"bot",name:"Vertical Spinner Battlebot",title:"A combat robot taken from CAD to RoboWars",cat:[M,R],
+sum:"A team entry for RoboWars 2026 at City St George’s, University of London.",
+tools:["CAD","3D printing","Teamwork"],
+goal:["Build a vertical spinner robot for an inter-university knockout competition."],
+did:["Designed the robot in CAD.","Chose every mechanical part.","Built the robot for our team’s entry.","Worked with the organisers’ standard electronics, supplied to every contestant for fairness."],
+problem:["Spinner blades breaking","The blade was the main part to break. We expected this and brought spares. The thinner and longer blades broke more often."],
+result:["Won 5 matches, including the final, taking first place and Best Engineered Bot at the event on 1 April 2026, against teams from King’s College London and Westminster.","Met the weight limit at about 2 kg with electronics, printed in PETG-CF.","Next time I would make the ramp longer and more aggressive, as it was winning a lot."],
+learned:"Thinner, longer spinner blades broke more often, so blade design has to trade reach against strength.",
+figs:[["bot","The assembled robot."],["bot-slicer","Chassis in the slicer."],["bot-cad","CAD close-up."],["bot-chassis","Printed chassis sections."],["bot-after","Taken apart after the event."],["bot-spinner-cad","CAD of the vertical spinner layout."],["bot-team","Team at the event."]],
+links:[["Official RoboWars 2026 report","https://www.citystgeorges.ac.uk/news-and-events/news/2026/may/robowars-2026-city-st-georges"]]},
+{id:"fma",name:"Alchemist Pocket Watch",title:"A Fullmetal Alchemist pocket watch with a round display",cat:[E,M],
+sum:"An analogue and digital watch face on a XIAO ESP32-S3 Sense with touch input.",
+tools:["Arduino C++","XIAO ESP32-S3 Sense","GC9A01 display","3D printing"],
+goal:["Package a round display and board into a pocket watch."],
+did:["Built the watch around a XIAO ESP32-S3 Sense and a GC9A01 display.","Drew the dial, hands and digital time in an off-screen sprite, redrawn about once a second."],
+result:["The firmware shows both time displays and reads touch coordinates.","An orange prototype led to a grey hinged case."],
+figs:[["fma","The finished watch."],["fma-dial","Analogue dial."],["fma-board","The round board outside its case."],["fma-back","Back of the closed case."],["fma-orange","Earlier orange case."]],
+model:["fma-clock.glb","3D model of the pocket watch case with engraved back"]},
+{id:"car",name:"RC Car",title:"A 3D-printed RC car, driven outdoors",cat:[M],
+sum:"My build of an open-source RC car design.",
+tools:["3D printing","Mechanical assembly","Wiring"],
+goal:["Print and assemble a drivable chassis from an open-source reference design."],
+did:["Assembled the printed structure, wheel assemblies and wiring."],
+problem:["Gears slipping under load","The drivetrain ran with the wheels lifted but slipped on the ground. I reprinted the gears in a tougher filament."],
+result:["The car drives and steers under its own power on pavement."],
+figs:[["car","The assembled car."],["car-gears","Printed gear assembly."],["car-chassis","Chassis during assembly."],["car-wiring","Wheel and motor wiring."]],
+video:["car","Outdoor driving test."]},
+{id:"drone",name:"Palm-sized Drone",title:"A 25 g drone with a custom flight board",cat:[M,E],
+sum:"ESP-FLY, a micro-UAV built with my teammate Max.",
+facts:[["25 g","mass with battery (18 g without)"],["68 g","thrust (≈0.67 N)"],["≈5 min","flight on a 250 mAh cell"],["50 m+","range"],["50 mm","frame"]],
+tools:["Fusion 360","Nylon additive manufacturing","KiCad","SMD PCB","4-layer PCB","XIAO ESP32-S3","MPU-6050","Coreless motors"],
+goal:["Make a light, compact drone with wireless control."],
+did:["Designed and fabricated the frame in Fusion 360 with lightweight structural optimisation.","Designed a KiCad SMD board with power management, MOSFET switching, status LEDs and radio telemetry.","Wrote the firmware and received telemetry over ESP-NOW."],
+result:["25 g with battery, 68 g thrust, about 5 minutes of flight and over 50 m of range."],
+problem:["A flight board light enough to fly","The board had to be as light as possible without compromising it. I used very small SMD MOSFETs, rearranged the layout to avoid shorts, made it a hat for the XIAO microcontroller and planned how its weight was distributed."],
+learned:"At this scale every gram matters, so board layout is also weight distribution.",
+figs:[["drone","The finished drone."],["drone-model","Blender render of the complete drone."],["drone-solder","Soldering a motor lead to the flight board."],["drone-board","3D render of the flight board."],["drone-frame","CAD view of the frame."]],
+model:["drone.glb","3D model of the complete drone"]},
+{id:"sixdof",name:"6-DOF Arm",title:"A teleoperated six-axis arm, built by a 20+ person team",cat:[R,M],
+sum:"A 2 ft arm inspired by the UR3, driven by a matching mini arm used as its controller, within a $500 budget.",
+facts:[["6","degrees of freedom"],["20+","person team"],["≈$180","spent of a $500 budget"],["200 g","payload"],["2 mm","repeatability"]],
+tools:["CAD","Python","Arduino","Servos","Forward and inverse kinematics","Teleoperation"],
+goal:["Design a 2 ft, six-axis arm within $500.","Control it by moving a miniature copy of the arm."],
+did:["Led the 20+ person team through the design.","Designed the CAD and wrote the control code.","Built the arm with four DS3218 and two MG90S servos.","Made a teleoperation arm whose joints match the main arm’s.","Developed Python to Arduino communication and forward and inverse kinematics.","Implemented PID control of the arm using servos."],
+problem:["Servo jitter and teleoperator sync","The hobby servos jittered, and keeping the arm in step with the controller was hard. I added PID control, used rubber bands as dampers and cleaned up the PWM signal."],
+result:["The arm runs under teleoperated control.","Carried a payload of about 200 g, with about 2 mm repeatability, limited by the hobby servos.","Built for about $180 of the $500 budget.","The software generates joint angles for a chosen 3D end-effector position and orientation."],
+learned:"Smooth motion from hobby servos needs control, damping and a clean PWM signal together.",
+figs:[["sixdof-full","The finished arm, with its controller arm beside it."],["sixdof-side","Side view showing the servos at the joints."],["sixdof-leader","The mini controller arm, with potentiometers at the joints."],["sixdof-grip","The 3D-printed gripper."],["sixdof-model","Blender render of both arms."],["arm-servos","CAD view with the six servos numbered, base to grip."]],video:["sixdof-anim","3D animation made in Blender to show how the controller works. It is not real footage."]},
+{id:"fpga",name:"Custom FPGA Board",title:"A six-layer FPGA board for a real-time synthesiser",cat:[E],
+sum:"An ECP5 board design for an IET competition, where I led the board design within technical_, a group of 20+. Boards were manufactured but never tested.",
+facts:[["6","PCB layers"],["ECP5","FPGA"],["20+","team members"]],
+tools:["KiCad","Verilog","DDR3","Controlled impedance","Signal integrity"],
+goal:["Design a board to run a custom real-time audio synthesiser with DDR3, UART, clocking and multi-rail power. Ethernet is planned for a later revision."],
+did:["I led the team and did the design work in the board repository.","I designed the board, including controlled-impedance routing, differential pairs and high-speed decoupling.","I wrote Verilog for DDR3 interfacing, clock-domain crossing, reset synchronisation and I/O constraints.","I ran the Verilog in simulation."],
+problem:["Keeping manufacturing cost down","I found that some choices added assembly and fabrication fees. I changed fixed linear regulators to adjustable ones to save on part reel fees, and reworked the BGA fanout so the six-layer board no longer needed a specified stackup."],
+result:["Simulation in VS Code showed a successful read and write.","One board was manufactured. It was not tested because of budget limits."],
+figs:[["minty-top","Render of the rev. 1 board design."],["minty-schematic","Board schematic."]],
+model:["minty-board.glb","3D model of the FPGA board"]
+},
+{id:"quadruped",name:"Quadruped Cat",title:"A four-legged robot cat",cat:[R],
+sum:"A robot cat loosely based on Dorian Todd’s open-source Sesame, with a lighter CAD model, ESP-NOW control and TPU feet.",
+tools:["CAD","3D printing","ESP32","Firmware","Servos"],
+goal:["Make a lighter robot cat with wireless control and better grip."],
+problem:["Writing the ESP-NOW control from scratch","I chose ESP-NOW because it responds much faster, but found little documentation for what I needed, so I wrote the control code from scratch."],
+result:["The finished robot walks.","It follows Sesame’s layout of eight servos, two per leg."],
+did:["Saved about 64 g of filament using gyroid infill at a lower density.","Added ESP-NOW wireless control.","Added TPU leg bottoms for better grip.","Built the robot using the same bill of materials as Sesame."],
+learned:"Gyroid infill at a lower density is a simple way to take weight out of printed parts.",
+figs:[["quadruped","The assembled robot."]],
+links:[["Sesame Robot Project","https://www.doriantodd.com/sesame/"],["Sesame CAD and firmware","https://github.com/dorianborian/sesame-robot/"]]},
+{id:"iv18",name:"IV-18 VFD Clock",title:"A vacuum tube clock built as a gift for my parents",cat:[E],
+sum:"A desk clock on an IV-18 vacuum fluorescent tube, run by one knob from a single USB-C cable.",
+tools:["XIAO ESP32-C6","MAX6921 driver","74AHCT125N","DS3231","Rotary encoder","3D printing"],
+goal:["Make a working desk clock to give my parents."],
+did:["Built the clock around an IV-18 driver board (MAX6921) and a XIAO ESP32-C6.","Level-shifted the control signals to 5 V with a 74AHCT125N.","Added a DS3231 real-time clock and a rotary encoder."],
+figs:[["iv18","The finished clock running."],["iv18-model","Blender render of the clock."]],
+video:["iv18","The clock being used with its knob, at twice normal speed."],
+model:["iv18.glb","3D model of the IV-18 clock"]},
+{id:"mp3",name:"E-paper MP3 Player",title:"A Wi-Fi-syncing MP3 player built to survive power cuts",cat:[E],
+sum:"A Raspberry Pi Zero 2 W player with an e-paper screen, one-knob control and automatic music sync from a Windows PC.",
+tools:["Raspberry Pi Zero 2 W","Linux (systemd)","Python","PowerShell","E-paper display","Rotary control","3D-printed case"],
+goal:["Play music with a single knob for control.","Sync the library from a PC over Wi-Fi without manual copying.","Protect the SD card if power is cut."],
+did:["Extended the Python epdplayer interface with cover art, an Up next queue and settings.","Built automatic sync between a PowerShell listener on the PC and the Pi, with safeguards against mass deletion.","Kept the root file system read-only, opening short write windows only when needed."],
+problem:["A card that would not lock again","The SD card sometimes stayed writable after a change. Moving the open song-rating database did not fix it, so I added an emergency read-only remount. The root cause is still unknown."],
+result:["222 automated tests passed at the final build, with 1 skipped.","After a power pull the card was read-only with all 7 songs intact.","Music was ready about 21 s after boot, down from 31 s."],
+figs:[["mp3","The finished unit."],["mp3-cad-front","CAD assembly, display side."],["mp3-cad-board","CAD view showing the Raspberry Pi Zero 2 W."]]},
+{id:"launcher",name:"Model Flywheel Launcher",title:"A twin-flywheel ball launcher, third version",cat:[M,E],
+video:["launcher","Animation of the Mk III made in Blender. It is a render, not a recording of a real test."],
+model:["launcher.glb","3D model of the Mk III launcher"],
+sum:"A turret that launches small printed balls. Shown here is the Mark III.",
+tools:["Fusion 360","3D printing","Arduino","PWM motor control"],
+goal:["Improve how the launcher feeds balls."],
+did:["Improved ball feeding in the Mk III.","The earlier Mark II fired 15 mm PLA balls with two flywheels, controlled by an Arduino Nano 33 IoT."],
+figs:[["launcher","Mark III."]]}];
+
+
+const S={pcb:"PCB and electronics",fw:"Firmware and code",cad:"CAD and 3D printing",rob:"Robotics and control",vis:"Computer vision",lead:"Team projects"};
+const X={
+nixie:{k:["pcb","fw","cad"],role:"Designed the boards and high-voltage driver, and wrote the firmware.",res:"All eight tubes work and the clock keeps time.",info:[["Timeline","June 2026 to present"]],
+ chk:[["Drive eight IN-14 tubes from USB-C","Met","All eight operate. Measured 4.98 V in and 170 V on the anodes, drawing about 1.5 A."],["Keep time without a network","Met","A battery-backed DS3231 holds the time."],["Finished enclosure","Met","Enclosure complete."]],
+ lesson:"Blank the dot drivers and set the expander output latches <strong>before</strong> enabling outputs."},
+boat:{k:["pcb","fw","cad","rob"],model:["boat-prototype.glb","3D model of the first boat prototype"],role:"Wrote the Wi-Fi control firmware and wired the electronics.",res:"Collected all the balls in 13 seconds.",
+ chk:[["Steer towards floating objects","Met","Shown in one pool run."],["Carry them in a central basket","Met","Collected all the balls in 13 s."],["Stay watertight","Met","No water got in, using lubricant and electrical tape."],["Run time","Met","About 30 minutes on one charge."]]},
+bmos:{k:["cad","fw","pcb","vis"],hero:"bmos-blue",role:"Designed the case and button board, configured RetroPie and built the AI features.",res:"Offline voice and camera AI runs on the handheld.",
+ pins:[[56,30,"Screen showing the assistant’s face"],[47,63,"Buttons fitted to the printed case"]],
+ figs:[["bmos-main","The finished unit running."],["bmos-board","Button board layout, rendered from the Gerber files."],["bmos-green","The green case."],["bmos-blue","The blue case."],["bmos","Front view of the handheld."]],
+ chk:[["Fit screen, controls and Raspberry Pi in a BMO case","Met","Two versions printed."],["Run a customised RetroPie build","Met","RetroPie Linux on the Pi."],["Offline voice and camera AI","Met","Runs on the finished unit. A quantised model cut reply time from about 60 s to 30 s."],["Lower operating temperature","Met","7 °C lower sustained temperature."]]},
+beacon:{k:["cad","rob","lead"],role:"Designing the front-mounted arm and gripper.",res:"In development. CAD only, not yet tested.",info:[["Timeline","2026–27 trials"]],
+ chk:[["Move beacons from rear cassette to uneven ground","Not yet tested","Layout in CAD."],["Survive an approximately 1 m drop when latched","Not yet tested","Folding position designed."]]},
+bot:{k:["cad","rob","lead"],model:["spinner-bot.glb","3D model of the vertical spinner assembly"],role:"Designed the CAD, chose every part and built the robot.",res:"Won first place and Best Engineered Bot at RoboWars.",info:[["Team","University team entry"]],
+ pins:[[43,70,"Weapon motor"],[52,33,"3D-printed chassis and top panel"]]},
+fma:{k:["fw","cad","pcb"],role:"Built the watch and wrote the display sketch.",res:"Shows analogue and digital time and reads touch.",pins:[[58,48,"Round display drawing the dial"],[64,74,"Hinged lid"]],
+ chk:[["Fit a round display and board in a pocket watch","Met","Grey hinged case."],["Show time on the display","Met","Analogue and digital, redrawn each second."]]},
+car:{k:["cad"],model:["tarmo5.glb","3D model of the car assembly",'camera-orbit="35deg 58deg auto"'],role:"Printed and assembled an open-source reference design.",res:"Drives and steers outdoors under its own power.",pins:[[45,28,"Printed structure I assembled"],[56,82,"Wheel assembly"]],
+ chk:[["Drivable printed chassis","Met","Driving test on pavement."]]},
+drone:{k:["pcb","cad","fw"],role:"Built with Max: frame, flight board and firmware.",res:"25 g, 68 g thrust, about 5 minutes of flight.",info:[["Timeline","March to October 2025"]],pins:[[53,50,"Nylon frame carrying my SMD board"]],
+ chk:[["Light and compact","Met","25 g and under 100 cm²."],["Wireless control","Met","XIAO ESP32-S3 radio telemetry."]]},
+sixdof:{k:["rob","fw","cad","lead"],model:["sixdof.glb","3D model of the arm and its controller"],role:"Led the team, designed the CAD and wrote the control code.",res:"Follows a miniature controller arm.",info:[["Team","20+ people"],["Budget","$500"],["Timeline","April to September 2025"]]},
+fpga:{k:["pcb","fw","lead"],pins:[[48,37,"Lattice ECP5 FPGA"],[22,37,"DDR3 memory"],[48,89,"USB-C port"],[75,86,"HDMI connector"],[85,46,"microSD socket"],[50,8,"40-pin header for spare I/O"]],role:"Team lead. I designed the board, then wrote and simulated the Verilog.",info:[["Team","20+ members"],["Timeline","Started October 2025"]],res:"Boards manufactured, not yet tested. Verilog run in simulation."},
+quadruped:{k:["cad","rob","fw"],model:["sesame-cat.glb","3D model of my refined quadruped assembly",'camera-orbit="35deg 65deg auto"'],role:"Cut weight, added ESP-NOW control and TPU feet, and built the robot.",res:"Walks, with ESP-NOW wireless control.",pins:[[51,32,"Body and face"],[29,60,"One of four legs"]]},
+mp3:{k:["cad","pcb","fw"],model:["mp3-assembly.glb","3D model of the MP3 player assembly",'camera-orbit="25deg 65deg auto"'],role:"Built the player, its software and the PC sync.",res:"Syncs music over Wi-Fi and stayed intact after a power pull.",pins:[[24,38,"Single control knob"],[60,37,"E-paper screen showing the track"]]},
+iv18:{k:["pcb","fw","cad"],role:"Built the whole clock.",res:"Working, and given to my parents."},
+launcher:{k:["cad","fw"],role:"Developed three versions; the Mk III feeds balls better.",res:"About 10 m range, measured.",pins:[[60,37,"Launcher head"],[35,74,"Base unit"]]}};
+P.forEach(p=>Object.assign(p,X[p.id]));
+P[0].pins=[[55,24,"IN-14 tubes I drive from my high-voltage circuit"],[52,76,"Finished enclosure"]];
+
+const RATIO={"quadruped": 1.333, "sixdof-poster": 0.562, "h-launcher": 1.333, "bot-chassis": 1.333, "t-boat": 1.501, "arm-rover": 1.404, "nixie-poster": 1.778, "fma-orange": 0.562, "nixie-layout": 2.023, "bot-cad": 1.777, "car-poster": 0.558, "boat-poster": 0.562, "fma": 1.333, "car-chassis": 1.333, "boat-remote": 0.937, "mp3": 1.333, "bot-slicer": 0.927, "fma-board": 0.562, "t-mp3": 1.5, "h-mp3": 1.333, "arm-joint": 1.623, "t-bot": 1.5, "bmos": 0.75, "car": 1.333, "t-launcher": 1.501, "fma-dial": 0.75, "boat-drive": 1.489, "boat": 1.777, "drone": 1.333, "bot-team": 1.359, "h-drone": 1.333, "car-wiring": 0.75, "t-bmos": 1.5, "t-quadruped": 1.501, "t-sixdof": 1.5, "bmos-green": 0.75, "bmos-blue": 1.333, "bot-after": 0.75, "t-car": 1.5, "car-gears": 0.562, "t-drone": 1.5, "t-beacon": 1.5, "boat-props": 1.777, "nixie-render": 2.397, "boat-bench": 0.751, "nixie": 1.333, "fma-back": 0.75, "h-quadruped": 1.335, "t-fma": 1.501, "bot": 0.75, "t-nixie": 1.5, "launcher": 1.333},BOX={"drone": [0.29, 0.19, 0.6, 0.6], "mp3": [0.13, 0.07, 0.78, 0.78], "quadruped": [0.16999999999999993, 0.09, 0.8, 0.8], "launcher": [0.08, 0.01, 0.92, 0.92]};
+
+for(const [id,[x,y,w,h]] of Object.entries(BOX)){const p=P.find(q=>q.id===id);p.figs[0]=["h-"+id,p.figs[0][1]];p.pins=p.pins.map(([a,b,t])=>[(a/100-x)/w*100,(b/100-y)/h*100,t])}
+P.find(q=>q.id==="drone").pins[0].splice(0,2,34,62);
+const PINS={"bot-spinner-cad":[[63,44,"Vertical spinner"],[61,55,"Weapon motor"],[32,33,"Drive motor"],[25,82,"Drive wheel"],[17,38,"Battery space"],[76,80,"Front wedge"]],"mp3-cad-front":[[39,66,"E-paper display"],[89,60,"Rotary control on the side"],[69,87,"USB-C connector"],[42,24,"Printed compartment beside the display"]],
+"mp3-cad-board":[[35,59,"Raspberry Pi Zero 2 W"],[37,50,"40-pin GPIO header holes"],[87,59,"Rotary control"],[71,87,"USB-C connector"],[24,17,"Clip tabs on the compartment"]],"bmos-board":[[22,43,"Tactile switches, seven in total"],[44,51,"Microcontroller board headers"],[94,31,"Mounting hole"]],"bot-slicer":[[62,18,"Raised arms"],[48,61,"Chassis body"]],"bot-cad":[[33,74,"Shaft"]],"bot-chassis":[[72,42,"Printed chassis section"]],"bot-after":[[41,63,"Motor"],[73,35,"Wiring"]],
+"fma-dial":[[50,49,"Analogue dial"],[51,82,"Hinged lid"]],"fma-board":[[44,45,"Camera"]],"fma-back":[[58,16,"Chain"],[50,81,"Engraved back"]],"fma-orange":[[40,53,"Orange prototype case"]],
+"arm-joint":[[76,27,"Joint housing"],[45,79,"Arm link"]],"nixie-render":[[45,22,"Driver components"],[9,35,"Screw terminals"]],"nixie-layout":[[34,73,"Pico 2 W"],[59,67,"Clock module"],[75,87,"Buzzer"]],
+"boat-props":[[11,17,"Left propeller"],[90,17,"Right propeller"],[50,79,"Basket"]],"boat-drive":[[32,34,"Motor"],[63,58,"Drive shaft"],[90,81,"Propeller"]],"boat-bench":[[27,12,"Joystick"],[50,62,"Arduino"]],"boat-remote":[[61,49,"Joystick"],[19,68,"Printed housing"]],
+"bmos-green":[[50,39,"Screen opening"],[50,74,"Controls"]],"bmos":[[50,26,"Screen opening"],[34,60,"Direction pad"]],
+"car-gears":[[44,31,"Gear"],[86,35,"Axle end"]],"car-chassis":[[50,38,"Printed chassis"],[35,67,"Shock absorbers"],[81,73,"Wheel"]],"car-wiring":[[27,47,"Wire connectors"]]};
+const MAIN=["nixie","boat","bmos","car"],$=s=>document.querySelector(s),by=id=>P.find(p=>p.id===id);
+const list=a=>a.length===1?`<p>${a[0]}</p>`:`<ul>${a.map(x=>`<li>${x}</li>`).join("")}</ul>`;
+const MARK={"Met":"✓","Not yet measured":"○","Not yet tested":"○"};
+const fig=(f,i,pins=/^(mp3-cad|bot-spinner)/.test(f[0])?PINS[f[0]]:undefined,cls="")=>`<figure class="${cls}" style="--r:${RATIO[f[0]]}"><div class="pins"><img src="media/${f[0]}.jpg" alt="${f[1]}" tabindex="0">${(pins&&pins.length>1?pins:[]).map((n,k)=>`<b aria-hidden="true" style="left:${n[0]}%;top:${n[1]}%">${k+1}</b>`).join("")}</div><figcaption><strong>Figure ${i+1}.</strong> ${f[1]}${pins?pins.length===1?` ${pins[0][2]}.`:`<ol>${pins.map(n=>`<li>${n[2]}</li>`).join("")}</ol>`:""}</figcaption></figure>`;
+Object.assign(RATIO,{"drone-solder": 1.179, "drone-board": 1.601, "drone-frame": 2.313});
+Object.assign(RATIO,{"mp3-cad-front":1.923,"mp3-cad-board":2.177});
+Object.assign(RATIO,{"minty-top":1.39,"minty-schematic":1.616,"bot-spinner-cad":1.563});
+Object.assign(RATIO,{"boat-cad": 1.237, "arm-red": 0.76, "arm-servos": 1.201});
+Object.assign(RATIO,{"bmos-main":0.750,"bmos-board":1.865});
+const skills=p=>p.k.map(k=>S[k]);
+let filter="all";
+const has=p=>(filter==="all"||p.k.includes(filter));
+const LINE={nixie:"Eight-tube clock powered from USB-C. All tubes work and it keeps time.",
+boat:"Wi-Fi boat that collected floating balls in a pool test.",
+bmos:"Raspberry Pi handheld with offline voice and camera AI in a 3D-printed case.",
+car:"3D-printed build of an open-source car design that drives outdoors.",
+beacon:"Rover arm for placing radio beacons. In development, CAD only.",
+bot:"Combat robot I designed and built. Competed at RoboWars 2026.",
+fma:"Pocket watch with a round touch display.",
+drone:"25 g drone built with a teammate. About 5 minutes of flight.",
+sixdof:"Teleoperated six-axis arm, built by a 20+ person team.",
+quadruped:"Four-legged robot loosely based on Sesame, with a lighter body, ESP-NOW control and TPU feet.",
+iv18:"Vacuum tube desk clock, built as a gift for my parents.",
+mp3:"One-knob e-paper music player that syncs from a PC over Wi-Fi.",
+launcher:"Turret that launches small printed balls, third version.",
+fpga:"Six-layer FPGA board design for a synthesiser, with Verilog run in simulation."};
+const card=p=>`<li class="card"><a href="#${p.id}"><img src="media/t-${p.id}.jpg" alt="" width="900" height="600" loading="lazy"><span class="name">${p.name}</span><span class="line">${LINE[p.id]||p.sum}</span></a></li>`;
+const feature=card;
+const PHOTO=["drone","sixdof","bot","fma","launcher","quadruped","mp3","beacon"];
+const MECH=["bot","sixdof","quadruped"],ELEC=["boat","bmos","drone"],PICK=[...MECH,...ELEC];
+const grid=(h,ids)=>`<h2>${h}</h2><ul class="features">${ids.map(by).map(card).join("")}</ul>`;
+const results=()=>grid("Mechanical design",MECH)+grid("Electronics and firmware",ELEC)+(rest=>`<h2>More projects</h2><ul class="gallery">${rest.map(card).join("")}</ul>`)(P.filter(p=>!PICK.includes(p.id)));
+const SMALL=["fma","launcher","quadruped","beacon"];
+const home=()=>`<div class="intro"><h1>Hi, I’m Abdul-Wase.</h1><p>Second-year General Engineering MEng, King’s College London. <strong>Looking for mechanical and electronics engineering internships.</strong></p></div>
+<div id="results">${results()}</div>`;
+const page=p=>{const all=p.figs.slice(),first=all[0],rest=all.slice(1),vid=p.video;
+const order=[...MAIN,...P.filter(x=>!MAIN.includes(x.id)).map(x=>x.id)],next=by(order[(order.indexOf(p.id)+1)%order.length]);
+const KD={nixie:[0,2,4,5],bmos:[0,3,4,7],sixdof:[0,1,3,5]}[p.id]||[0,1,2,3],KF={boat:[0,1,3],bot:[0,2,4]}[p.id]||[0,1,2];
+const mine=p.did.filter((_,i)=>KD.includes(i)),extra=p.did.filter((_,i)=>!KD.includes(i)),show=rest.filter((_,i)=>KF.includes(i)),more=rest.filter((_,i)=>!KF.includes(i));
+const facts=[["Result",p.res],["My role",p.role],["Skills",`<ul class="sk">${skills(p).map(x=>`<li>${x}</li>`).join("")}</ul>`],...(p.info||[])].filter(x=>x[1]);
+const film=vid?`<figure class="film"><video controls playsinline muted preload="none" poster="media/${vid[0]}-poster.jpg" src="media/${vid[0]}.mp4" aria-label="${vid[1]}"></video><figcaption>${vid[1]} (No sound.)</figcaption></figure>`:"";
+const lead=first?fig(first,0,p.pins,"hero"):film;
+return `<article><div class="top${lead?"":" solo"}"><div class="side"><p class="crumb">${p.name}</p><h1>${p.title}</h1><p class="lead">${p.sum}</p>
+<dl class="summary">${facts.map(f=>`<div><dt>${f[0]}</dt><dd>${f[1]}</dd></div>`).join("")}</dl></div>${lead}</div>
+${p.goal?`<div class="text"><section><h2>Objective and requirements</h2>${list(p.goal)}</section></div>`:""}
+<div class="text"><section>${p.chk?`<h2>Results against requirements</h2>${list(p.chk.filter(c=>c[1]!=="Not yet measured").map(c=>`<strong>${c[0]}:</strong> ${c[1].toLowerCase()}. ${c[2]||""}`))}`:p.result?`<h2>Results</h2>${list(p.result)}`:""}</section></div>
+<div class="text"><section><h2>What I did</h2>${list(mine)}</section>
+${p.problem?`<section><h2>Problem solved: ${p.problem[0].charAt(0).toLowerCase()+p.problem[0].slice(1)}</h2><p>${p.problem[1]}</p></section>`:""}${p.learned?`<section><h2>What I learned</h2><p>${p.learned}</p></section>`:""}</div>
+${show.length?`<h2>Design and build</h2><div class="shots">${show.map((f,i)=>fig(f,i+1)).join("")}</div><p class="small">Tap an image to enlarge it.</p>`:""}
+${more.length?`<details><summary>More photos (${more.length})</summary><div class="shots">${more.map((f,i)=>fig(f,i+1+show.length)).join("")}</div></details>`:""}
+${extra.length?`<details><summary>More on what I did</summary>${list(extra)}</details>`:""}
+${first&&film?`<h2>Video</h2>${film}`:""}
+${p.model?`<h2>3D model</h2><model-viewer src="media/${p.model[0]}"  ${p.model[2]||""} camera-controls alt="${p.model[1]}"></model-viewer><p class="small">${p.model[1]}. Drag or use arrow keys to rotate.</p>`:""}
+${p.lesson&&!p.problem?`<h2>Lesson learned</h2><p>${p.lesson}</p>`:""}
+<details><summary>Technical details</summary><p><strong>Tools and methods</strong></p><ul class="sk">${p.tools.map(x=>`<li>${x}</li>`).join("")}</ul>${p.facts?`<ul>${p.facts.map(f=>`<li><strong class="mono">${f[0]}</strong> ${f[1]}</li>`).join("")}</ul>`:""}</details>
+${p.links?`<h2>References</h2>${list(p.links.map(l=>`<a href="${l[1]}">${l[0]}</a>`))}`:""}
+<p class="next"><a href="#home">← All projects</a><a href="#${next.id}">Next: ${next.name} →</a></p></article>`};
+const about=`<h1>About me</h1><p>I like builds where I can work on the whole system. On my Nixie clock that meant both circuit boards, the enclosure and the firmware.</p>
+<h2>Education</h2>${list(["<strong>King’s College London:</strong> General Engineering MEng, 2025 to present. Modules include Analog Systems, Mathematics and Programming, and Signals and Systems. Also studying the AKC.","<strong>Newham Collegiate Sixth Form:</strong> A-levels in Mathematics (A*), Further Mathematics (A) and Physics (A), 2022 to 2025."])}
+<h2>Experience</h2><h3>Treasurer, Hack Club (2025 to 2026)</h3>${list(["Led a £12k+ budget for Blueprint, a hardware introduction programme.","Delivered weekly engineering workshops, including Ansys and Fusion sessions to 1,000+ online participants.","Moderated hundreds of project submissions each week.","Secured £8k of sponsorship from companies including GitHub, Google and Qualcomm.","Overhauled the bill-of-materials system, cutting component costs by 18%."])}
+<h3>Research contributor, UCL ORBYT (2023 to 2025)</h3>${list(["Analysed N₂D₂ molecular spectra and visualised energy levels with Matplotlib.","Contributed to a published study on molecular spectroscopy relevant to exoplanet atmospheres."])}
+<h2>Outside my course</h2><p>I help run the King’s Robotics and Electronics Clubs, teach computing, internet safety and cybersecurity at Glade, and volunteer at a primary school computing club. I’m an IET student member.</p>
+<h2>Skills</h2>${list(["<strong>Electronics:</strong> KiCad, PCB design, Verilog and FPGA design, I²C, Arduino, Raspberry Pi","<strong>Programming and control:</strong> C++, Python, MATLAB, Simulink, ROS, PID control","<strong>Mechanical:</strong> Fusion 360, Ansys, 3D printing"])}
+<h2>Contact</h2><p>Email: <a href="mailto:wase.khawar@hotmail.com">wase.khawar@hotmail.com</a><br>GitHub: <a href="https://github.com/LightestDark">LightestDark on GitHub</a><br><a href="Abdul-Wase-Khawar-CV.pdf">Read my CV (PDF)</a><br><a href="Abdul-Wase-Khawar-portfolio.pdf">Printable portfolio (PDF)</a></p>`;
+
+/* Print version: one main project per page (open index.html#print) */
+const PF={
+bot:{t:"A spinner battlebot that won RoboWars",o:"First place and Best Engineered Bot, RoboWars 2026. I designed the CAD, chose every mechanical part and built it.",goal:"Build a vertical spinner for an inter-university knockout, within the weight limit.",did:["Designed the robot in CAD","Chose every mechanical part","Built the team’s entry around the organisers’ standard electronics"],res:["Won 5 matches, including the final","About 2 kg in PETG-CF, within the limit","Learned: longer, thinner blades broke more often"],figs:["bot-spinner-cad","bot-slicer","bot-chassis"]},
+nixie:{t:"An eight-tube Nixie clock powered from USB-C",o:"All eight tubes work and it keeps time. I designed both PCBs and the high-voltage driver, and wrote the firmware.",goal:"Drive eight IN-14 tubes safely from USB-C and keep time without a network.",did:["Designed two KiCad PCBs with high-voltage clearances","Simulated the multiplexed driver in LTspice","Programmed the Pico 2 W and debugged timing on an oscilloscope"],res:["4.98 V input, 170 V on the anodes, about 1.5 A","A battery-backed DS3231 holds the time","Reference design: open-source divergence meter"],figs:["nixie-render","nixie-layout","nixie-model"]},
+bmos:{t:"A BMO handheld with offline voice and camera AI",o:"Voice and camera AI run on the Raspberry Pi itself. I designed the case and button board and built on Be More Agent.",goal:"Fit a screen, controls and Raspberry Pi in a BMO case, with an offline AI companion.",did:["Designed the printed case in Blender and Fusion 360","Designed a seven-button PCB in KiCad","Built the voice assistant on the open-source Be More Agent"],res:["Reply time cut from about 60 s to 30 s","7 °C lower sustained temperature after rerouting vents","Trained a custom wake word and voice"],figs:["bmos-board","bmos-green","bmos-blue"]},
+sixdof:{t:"A six-axis arm steered by a miniature copy",o:"Built by a 20+ person team that I led. I designed the CAD and wrote the control code.",goal:"A 2 ft, six-axis, teleoperated arm within $500.",did:["Led the 20+ person team","Designed the CAD and teleoperation arm","Wrote PID control and forward and inverse kinematics"],res:["About 200 g payload and 2 mm repeatability","About $180 of the $500 budget","Jitter reduced with PID, damping and cleaner PWM"],figs:["sixdof-leader","arm-servos","sixdof-grip"]}};
+const PICK4=["bot","nixie","bmos","sixdof"];
+const shot=(n,cap,pins)=>`<figure><div class="pins"><img src="media/${n}.jpg" alt="">${(pins||[]).map((q,k)=>`<b style="left:${q[0]}%;top:${q[1]}%">${k+1}</b>`).join("")}</div><figcaption>${cap}${pins?" "+pins.map((q,k)=>`<strong>${k+1}</strong> ${q[2]}`).join(" · "):""}</figcaption></figure>`;
+const printView=()=>`<section class="pg"><h1>Abdul-Wase Khawar</h1><p>General Engineering MEng, King’s College London. Seeking mechanical and electronics engineering internships.<br><a href="mailto:wase.khawar@hotmail.com">wase.khawar@hotmail.com</a> · <a href="https://github.com/LightestDark">github.com/LightestDark</a> · <a href="https://wase.is-a.dev/">wase.is-a.dev</a></p><div class="tiles">${PICK4.map(id=>`<div><img src="media/t-${id}.jpg" alt=""><h2>${by(id).name}</h2><p>${PF[id].t}</p></div>`).join("")}</div></section>`+PICK4.map(id=>{const p=by(id),c=PF[id],cap=n=>([...p.figs].find(f=>f[0]===n)||[n,n==="arm-servos"?"Servo layout in CAD.":""])[1];return `<section class="pg"><p class="crumb">Abdul-Wase Khawar · wase.khawar@hotmail.com</p><h1>${c.t}</h1><p class="o">${c.o}</p><div class="hero">${shot(p.figs[0][0],p.figs[0][1],p.pins&&p.pins.length>1?p.pins:null)}</div><div class="row">${c.figs.map(n=>shot(n,cap(n))).join("")}</div><div class="three"><div><h2>Objective</h2><p>${c.goal}</p></div><div><h2>What I did</h2><ul>${c.did.map(x=>`<li>${x}</li>`).join("")}</ul></div><div><h2>Results</h2><ul>${c.res.map(x=>`<li>${x}</li>`).join("")}</ul></div></div></section>`}).join("");
+let mv;
+function show(){const h=location.hash.slice(1),p=by(h),print=h==="print";document.body.classList.toggle("printing",print);
+$("#app").innerHTML=print?printView():p?page(p):h==="about"?about:home();
+if(p?.model&&!mv){mv=document.createElement("script");mv.type="module";mv.src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4.0.0/dist/model-viewer.min.js";document.head.appendChild(mv)}
+document.title=p?p.name+", Abdul-Wase Khawar":h==="about"?"About, Abdul-Wase Khawar":"Abdul-Wase Khawar, engineering portfolio";
+document.querySelectorAll("nav a[href^='#']").forEach(a=>a.getAttribute("href")==="#"+(h||"home")?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"))}
+const refresh=()=>{$("#results").innerHTML=results();$("#count").textContent=P.filter(has).length+" projects shown"};
+$("#app").addEventListener("click",e=>{const b=e.target.closest("[data-f]");if(!b)return;filter=b.dataset.f;document.querySelectorAll("[data-f]").forEach(x=>x.setAttribute("aria-pressed",x===b));refresh()});
+const zoom=document.body.appendChild(document.createElement("dialog"));
+const enlarge=im=>{zoom.innerHTML=`<form method="dialog"><button>Close</button></form><img src="${im.getAttribute("src")}" alt="${im.alt}">`;zoom.showModal()};
+$("#app").addEventListener("click",e=>{if(e.target.matches(".pins img"))enlarge(e.target)});
+$("#app").addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.matches(".pins img"))enlarge(e.target)});
+addEventListener("hashchange",()=>{zoom.close();show();scrollTo(0,0);$("#app").focus({preventScroll:true})});show();
+</script></body></html>
